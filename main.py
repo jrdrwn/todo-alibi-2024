@@ -6,9 +6,12 @@ LINE = (
 )
 
 
+ENTRY_OUT = "/output/entry.txt"
+
+
 def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    os.makedirs(os.path.dirname(ENTRY_OUT), exist_ok=True)
+    with open(ENTRY_OUT, "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
 
 
